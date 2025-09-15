@@ -7,9 +7,9 @@
 
 body {
     font-family: 'Space Mono', monospace;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: #ffffff;
     min-height: 100vh;
-    color: #333;
+    color: #2e3338;
     line-height: 1.6;
 }
 
@@ -26,11 +26,10 @@ body {
 .header {
     text-align: center;
     margin-bottom: 40px;
-    background: rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(10px);
-    border-radius: 20px;
+    background: #5865f2;
+    border-radius: 16px;
     padding: 30px;
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 16px rgba(88, 101, 242, 0.3);
 }
 
 .gov-header {
@@ -42,18 +41,19 @@ body {
 }
 
 .emblem {
-    background: rgba(255, 255, 255, 0.2);
+    background: #ffffff;
     border-radius: 50%;
     padding: 15px;
     display: flex;
     align-items: center;
     justify-content: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
 .emblem i {
     width: 3rem;
     height: 3rem;
-    color: #fff;
+    color: #5865f2;
 }
 
 .gov-info {
@@ -112,18 +112,18 @@ body {
 
 /* Upload Section */
 .upload-section {
-    background: rgba(255, 255, 255, 0.95);
-    border-radius: 20px;
+    background: #f2f3f5;
+    border-radius: 16px;
     padding: 40px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-    border: 2px dashed #ddd;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    border: 2px dashed #d4d7dc;
     transition: all 0.3s ease;
 }
 
 .upload-section:hover {
-    border-color: #667eea;
+    border-color: #5865f2;
     transform: translateY(-2px);
-    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+    box-shadow: 0 8px 24px rgba(88, 101, 242, 0.2);
 }
 
 .upload-area {
@@ -145,19 +145,19 @@ body {
 .upload-icon i {
     width: 4rem;
     height: 4rem;
-    color: #667eea;
+    color: #5865f2;
 }
 
 .upload-tips {
     margin-top: 15px;
     padding: 10px;
-    background: rgba(102, 126, 234, 0.1);
+    background: rgba(88, 101, 242, 0.1);
     border-radius: 8px;
-    border: 1px solid rgba(102, 126, 234, 0.2);
+    border: 1px solid rgba(88, 101, 242, 0.2);
 }
 
 .upload-tips small {
-    color: #667eea;
+    color: #5865f2;
     font-weight: 600;
     display: flex;
     align-items: center;
@@ -174,21 +174,21 @@ body {
     font-size: 1.5rem;
     font-weight: 700;
     margin-bottom: 10px;
-    color: #333;
+    color: #2e3338;
 }
 
 .upload-area p {
     font-size: 1rem;
-    color: #666;
+    color: #5c6370;
     margin-bottom: 20px;
 }
 
 .upload-btn {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: #5865f2;
     color: white;
     border: none;
     padding: 12px 30px;
-    border-radius: 25px;
+    border-radius: 8px;
     font-family: 'Space Mono', monospace;
     font-size: 1rem;
     font-weight: 700;
@@ -199,18 +199,19 @@ body {
 }
 
 .upload-btn:hover {
+    background: #4752c4;
     transform: translateY(-2px);
-    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+    box-shadow: 0 8px 20px rgba(88, 101, 242, 0.4);
 }
 
 /* Image Preview */
 .image-preview {
     position: relative;
     text-align: center;
-    background: #f8f9fa;
-    border-radius: 15px;
+    background: #ffffff;
+    border-radius: 12px;
     overflow: hidden;
-    border: 3px solid #667eea;
+    border: 3px solid #5865f2;
 }
 
 .image-preview img {
@@ -226,7 +227,7 @@ body {
     position: absolute;
     top: 10px;
     right: 10px;
-    background: #ff4757;
+    background: #ed4245;
     color: white;
     border: none;
     width: 35px;
@@ -248,7 +249,7 @@ body {
 }
 
 .remove-btn:hover {
-    background: #ff3838;
+    background: #da373c;
     transform: scale(1.1);
 }
 
@@ -257,18 +258,18 @@ body {
 /* Action Section */
 .action-section {
     text-align: center;
-    background: rgba(255, 255, 255, 0.95);
-    border-radius: 20px;
+    background: #f2f3f5;
+    border-radius: 16px;
     padding: 30px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
 }
 
 .analyze-btn {
-    background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
-    color: white;
+    background: #5865f2;
+    color: #ffffff;
     border: none;
     padding: 18px 40px;
-    border-radius: 30px;
+    border-radius: 8px;
     font-family: 'Space Mono', monospace;
     font-size: 1.2rem;
     font-weight: 700;
@@ -294,13 +295,13 @@ body {
     margin-top: 15px;
     text-align: center;
     padding: 10px;
-    background: rgba(102, 126, 234, 0.1);
+    background: rgba(88, 101, 242, 0.1);
     border-radius: 8px;
-    border: 1px solid rgba(102, 126, 234, 0.2);
+    border: 1px solid rgba(88, 101, 242, 0.2);
 }
 
 .integration-note small {
-    color: #667eea;
+    color: #5865f2;
     font-weight: 600;
     display: flex;
     align-items: center;
@@ -314,16 +315,18 @@ body {
 .integration-note i {
     width: 14px;
     height: 14px;
-    color: #667eea;
+    color: #5865f2;
 }
 
 .analyze-btn:enabled:hover {
+    background: #4752c4;
     transform: translateY(-3px);
-    box-shadow: 0 10px 25px rgba(46, 204, 113, 0.4);
+    box-shadow: 0 10px 25px rgba(88, 101, 242, 0.4);
 }
 
 .analyze-btn:disabled {
-    background: #bdc3c7;
+    background: #d4d7dc;
+    color: #80848e;
     cursor: not-allowed;
     transform: none;
     box-shadow: none;
@@ -347,10 +350,10 @@ body {
 
 /* Results Section */
 .results-section {
-    background: rgba(255, 255, 255, 0.95);
-    border-radius: 20px;
+    background: #f2f3f5;
+    border-radius: 16px;
     padding: 40px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
     animation: slideIn 0.5s ease-out;
 }
 
@@ -368,7 +371,7 @@ body {
 .results-header h2 {
     font-size: 2rem;
     font-weight: 700;
-    color: #333;
+    color: #2e3338;
     margin-bottom: 25px;
     text-align: center;
     display: flex;
@@ -380,7 +383,7 @@ body {
 .results-header h2 i {
     width: 2rem;
     height: 2rem;
-    color: #667eea;
+    color: #5865f2;
 }
 
 .validation-status {
@@ -388,10 +391,10 @@ body {
 }
 
 .status-badge {
-    background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
-    color: white;
+    background: #248046;
+    color: #ffffff;
     padding: 8px 16px;
-    border-radius: 20px;
+    border-radius: 16px;
     font-size: 0.9rem;
     font-weight: 600;
     display: inline-flex;
@@ -405,17 +408,18 @@ body {
 }
 
 .breed-info {
-    background: #f8f9fa;
-    border-radius: 15px;
+    background: #ffffff;
+    border-radius: 12px;
     padding: 25px;
     margin-bottom: 20px;
-    border-left: 5px solid #667eea;
+    border-left: 5px solid #5865f2;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
 }
 
 .breed-name {
     font-size: 1.5rem;
     font-weight: 700;
-    color: #333;
+    color: #2e3338;
     margin-bottom: 15px;
     display: flex;
     align-items: center;
@@ -425,7 +429,7 @@ body {
 .breed-name i {
     width: 1.5rem;
     height: 1.5rem;
-    color: #667eea;
+    color: #5865f2;
 }
 
 .breed-header {
@@ -451,17 +455,17 @@ body {
 }
 
 .category-badge.indigenous {
-    background: linear-gradient(135deg, #e67e22 0%, #d35400 100%);
-    color: white;
+    background: #f0b232;
+    color: #2e3338;
 }
 
 .category-badge.crossbred {
-    background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+    background: #5865f2;
     color: white;
 }
 
 .category-badge.non-descript {
-    background: linear-gradient(135deg, #95a5a6 0%, #7f8c8d 100%);
+    background: #80848e;
     color: white;
 }
 
@@ -489,15 +493,15 @@ body {
 }
 
 .detail-item {
-    background: #fff;
+    background: #f9f9f9;
     padding: 15px;
-    border-radius: 10px;
-    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    border: 1px solid #e3e5e8;
 }
 
 .detail-label {
     font-weight: 700;
-    color: #667eea;
+    color: #5865f2;
     margin-bottom: 5px;
     font-size: 1rem;
     display: flex;
@@ -511,16 +515,16 @@ body {
 }
 
 .detail-value {
-    color: #333;
+    color: #2e3338;
     line-height: 1.6;
 }
 
 .confidence-score {
     text-align: center;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: #5865f2;
     color: white;
     padding: 15px;
-    border-radius: 10px;
+    border-radius: 8px;
     margin-top: 20px;
 }
 
@@ -555,22 +559,22 @@ body {
 }
 
 .validation-level.high {
-    background: #2ecc71;
+    background: #248046;
     color: white;
 }
 
 .validation-level.medium {
-    background: #f39c12;
-    color: white;
+    background: #f0b232;
+    color: #2e3338;
 }
 
 .validation-level.low {
-    background: #e74c3c;
+    background: #da373c;
     color: white;
 }
 
 .bpa-section {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: #5865f2;
     color: white;
     border: none;
 }
@@ -590,10 +594,10 @@ body {
 
 /* Error Section */
 .error-section {
-    background: rgba(255, 107, 107, 0.95);
-    border-radius: 20px;
+    background: #da373c;
+    border-radius: 16px;
     padding: 30px;
-    box-shadow: 0 10px 30px rgba(255, 107, 107, 0.3);
+    box-shadow: 0 4px 16px rgba(218, 55, 60, 0.3);
     animation: slideIn 0.5s ease-out;
 }
 
@@ -627,10 +631,9 @@ body {
     text-align: center;
     margin-top: 40px;
     padding: 25px;
-    background: rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(10px);
-    border-radius: 15px;
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: #f2f3f5;
+    border-radius: 12px;
+    border: 1px solid #e3e5e8;
 }
 
 .footer-content {
@@ -650,7 +653,7 @@ body {
 }
 
 .footer p {
-    color: rgba(255, 255, 255, 0.9);
+    color: #5c6370;
     font-size: 0.9rem;
     margin: 5px 0;
     display: flex;
@@ -661,7 +664,7 @@ body {
 .footer i {
     width: 16px;
     height: 16px;
-    color: rgba(255, 255, 255, 0.7);
+    color: #80848e;
 }
 
 @media (max-width: 768px) {
@@ -728,24 +731,24 @@ body {
 
 /* Drag and Drop States */
 .upload-area.drag-over {
-    border-color: #667eea;
-    background: rgba(102, 126, 234, 0.05);
+    border-color: #5865f2;
+    background: rgba(88, 101, 242, 0.1);
     transform: scale(1.02);
-    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.2);
+    box-shadow: 0 8px 25px rgba(88, 101, 242, 0.3);
 }
 
 .upload-area.drag-over .upload-icon i {
     animation: bounce 0.6s ease-in-out infinite alternate;
-    color: #667eea;
+    color: #5865f2;
     transform: scale(1.1);
 }
 
 .upload-area.drag-over h3 {
-    color: #667eea;
+    color: #5865f2;
 }
 
 .upload-area.drag-over p {
-    color: #667eea;
+    color: #5865f2;
 }
 
 @keyframes bounce {
