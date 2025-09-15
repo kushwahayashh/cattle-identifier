@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BPA Cattle Breed Identifier - Rashtriya Gokul Mission</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="gov-header">
+                <div class="emblem">
+                    <i data-lucide="shield"></i>
+                </div>
+                <div class="gov-info">
+                    <h1 class="title"><i data-lucide="cow"></i> BPA Cattle Breed Identifier</h1>
+                    <p class="subtitle">Rashtriya Gokul Mission | Government of India</p>
+                    <p class="mission-text">AI-Powered Decision Support for Field Level Workers</p>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="upload-section">
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-content">
+                        <div class="upload-icon"><i data-lucide="camera"></i></div>
+                        <h3>Upload Animal Image</h3>
+                        <p>Drag & drop, paste (Ctrl+V), or click to upload cattle/buffalo image</p>
+                        <input type="file" id="imageInput" accept="image/*" hidden>
+                        <button class="upload-btn" id="uploadBtn">Select Image</button>
+                        <div class="upload-tips">
+                            <small><i data-lucide="info"></i> Tips: Ensure good lighting and clear side view of the animal</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="image-preview" id="imagePreview" style="display: none;">
+                    <img id="previewImg" alt="Uploaded cattle image">
+                    <button class="remove-btn" id="removeBtn"><i data-lucide="x"></i></button>
+                </div>
+            </div>
+
+
+
+            <div class="action-section">
+                <button class="analyze-btn" id="analyzeBtn" disabled>
+                    <span class="btn-text"><i data-lucide="scan"></i> Identify Breed</span>
+                    <div class="loading-spinner" style="display: none;"></div>
+                </button>
+                <div class="integration-note">
+                    <small><i data-lucide="link"></i> Results will support BPA registration decisions</small>
+                </div>
+            </div>
+
+            <div class="results-section" id="resultsSection" style="display: none;">
+                <div class="results-header">
+                    <h2><i data-lucide="check-circle"></i> Breed Classification Results</h2>
+                    <div class="validation-status">
+                        <span class="status-badge"><i data-lucide="shield-check"></i> BPA Validation Ready</span>
+                    </div>
+                </div>
+                <div class="results-content" id="resultsContent">
+                    <!-- Results will be populated here -->
+                </div>
+            </div>
+
+            <div class="error-section" id="errorSection" style="display: none;">
+                <div class="error-content">
+                    <h3><i data-lucide="alert-triangle"></i> Error</h3>
+                    <p id="errorMessage"></p>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="gov-footer">
+                    <p><i data-lucide="flag"></i> Government of India | Ministry of Fisheries, Animal Husbandry and Dairying</p>
+                    <p>Rashtriya Gokul Mission - Bharat Pashudhan App Integration</p>
+                </div>
+                <div class="tech-footer">
+                    <p>Powered by AI | Built for Field Level Workers</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
